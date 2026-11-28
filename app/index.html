@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nest — Household Budget</title>
+<meta name="description" content="Nest is a household budget site for the Alvarez family: plan the month, track every expense, save toward goals, keep bills on time, and read the story in the reports.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/dashboard" aria-label="Nest — Household Budget, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="34" height="34"><path d="M16 4 L29 17 H25 V28 H19 V21 H13 V28 H7 V17 H3 Z" fill="#FAF6EF"/><path d="M16 4 L29 17 H25 V28 H7 V17 H3 Z" fill="none" stroke="#1E4D3B" stroke-width="1.5"/></svg>
+      </span>
+      <span class="brand-text"><strong>Nest</strong><span>Household Budget</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a class="nav-link" href="#/dashboard">Dashboard</a>
+      <a class="nav-link" href="#/planner">Planner</a>
+      <a class="nav-link" href="#/tracker">Tracker</a>
+      <a class="nav-link" href="#/goals">Goals</a>
+      <a class="nav-link" href="#/bills">Bills</a>
+      <a class="nav-link" href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="page"></main>
+<noscript><p class="noscript-note">Nest needs JavaScript to show the budget views — please enable it and reload.</p></noscript>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Nest — Household Budget</strong> · Made for the Alvarez family, November 2026.</p>
+    <p>Demo data — example figures. Nothing here is a real household’s money; the numbers are fictional and stored only in your browser.</p>
+    <p>Works fully offline. Your changes are saved on this device and never sent anywhere.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="format.js"></script>
+<script src="charts.js"></script>
+<script src="store.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
