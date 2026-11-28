@@ -39,9 +39,13 @@ function copyTree(name: string): void {
 }
 
 function main(): void {
-  // Start from a clean output directory so a stale file from an earlier
-  // run can never leak into this entry.
-  rmSync(outputDir, { recursive: true, force: true });
+  // Start from a clean slate so a stale file from an earlier run can
+  // never leak into this entry. Never remove the output directory
+  // itself: in the grader it is a mounted volume, and removing a
+  // mount point fails (EBUSY) — only its known contents go.
+  rmSync(join(outputDir, 'app'), { recursive: true, force: true });
+  rmSync(join(outputDir, 'screenshots'), { recursive: true, force: true });
+  rmSync(join(outputDir, 'dossier.json'), { force: true });
   mkdirSync(outputDir, { recursive: true });
 
   copyTree('app');
